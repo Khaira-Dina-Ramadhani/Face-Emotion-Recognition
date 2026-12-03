@@ -1,0 +1,27 @@
+HASIL EVALUASI V5 PERBAIKAN
+
+Akurasi: 59.85%
+
+LAPORAN KLASIFIKASI
+              precision    recall  f1-score   support
+
+       angry       0.49      0.53      0.51       958
+     disgust       0.57      0.59      0.58       111
+        fear       0.48      0.38      0.43      1024
+       happy       0.82      0.78      0.80      1774
+     neutral       0.52      0.58      0.55      1233
+         sad       0.46      0.48      0.47      1247
+    surprise       0.77      0.75      0.76       831
+
+    accuracy                           0.60      7178
+   macro avg       0.59      0.59      0.59      7178
+weighted avg       0.60      0.60      0.60      7178
+
+CONFUSION MATRIX
+[[ 512   17   75   53  120  159   22]
+ [  21   66    4    4    7    8    1]
+ [ 128   11  392   44  136  221   92]
+ [  73    7   46 1384  132   93   39]
+ [ 111    5   81   90  721  209   16]
+ [ 162    8  148   85  234  595   15]
+ [  36    2   70   36   40   21  626]]

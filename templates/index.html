@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Face Emotion Recognition</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#beranda" class="brand">
+            <span class="brand-icon">F</span>
+            Face <span>Emotion Recognition</span>
+        </a>
+
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#fitur">Fitur</a>
+            <a href="#tentang">Tentang</a>
+        </nav>
+
+        <a href="#fitur" class="nav-button">Mulai Pengenalan ↗</a>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                <span class="status-dot"></span>
+                FACE EMOTION RECOGNITION
+            </div>
+
+            <h1>
+                Sistem Pengenalan<br>
+                <span>Ekspresi Wajah</span>
+            </h1>
+
+            <p>
+                Aplikasi untuk mengenali dan mengklasifikasikan
+                tujuh kategori ekspresi wajah melalui gambar,
+                video, dan kamera secara langsung.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#fitur" class="primary-button">
+                    Mulai Pengenalan <span>→</span>
+                </a>
+
+                <a href="#tentang" class="secondary-button">
+                    Tentang Sistem
+                </a>
+            </div>
+
+            <div class="hero-info">
+                <div>
+                    <strong>07</strong>
+                    <span>Kategori Ekspresi</span>
+                </div>
+
+                <div>
+                    <strong>03</strong>
+                    <span>Metode Pengenalan</span>
+                </div>
+
+                <div>
+                    <strong>48×48</strong>
+                    <span>Ukuran Citra Wajah</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-glow"></div>
+
+            <div class="analysis-card">
+                <div class="analysis-header">
+                    <span>PENGENALAN EKSPRESI</span>
+                    <span class="live-status">● SIAP DIGUNAKAN</span>
+                </div>
+
+                <div class="face-illustration">
+                    <div class="face-circle">
+                        <div class="face">
+                            <div class="eyes">
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="nose"></div>
+                            <div class="mouth"></div>
+                        </div>
+
+                        <span class="scan-line"></span>
+                        <span class="corner top-left"></span>
+                        <span class="corner top-right"></span>
+                        <span class="corner bottom-left"></span>
+                        <span class="corner bottom-right"></span>
+                    </div>
+                </div>
+
+                <div class="analysis-footer">
+                    <div>
+                        <span class="small-label">METODE PENGOLAHAN</span>
+                        <strong>CNN + MediaPipe</strong>
+                    </div>
+                    <div class="engine-icon">CV</div>
+                </div>
+            </div>
+
+            <div class="floating-label label-one">
+                <span class="label-dot"></span>
+                Pengenalan Wajah
+            </div>
+
+            <div class="floating-label label-two">
+                <span>✓</span> Klasifikasi Ekspresi
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TECHNOLOGY STRIP -->
+    <section class="technology">
+        <span>LIBRARY YANG DIGUNAKAN</span>
+        <strong>OpenCV</strong>
+        <strong>MediaPipe</strong>
+        <strong>TensorFlow</strong>
+        <strong>Convolutional Neural Network</strong>
+    </section>
+
+
+    <!-- FEATURES -->
+    <section class="features section" id="fitur">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">FITUR PENGENALAN</span>
+                <h2>Pilih Metode <span>Pengenalan</span></h2>
+                <p>
+                    Pilih salah satu metode berikut untuk memulai
+                    proses pengenalan ekspresi wajah.
+                </p>
+            </div>
+
+            <div class="section-number">01 / 03</div>
+        </div>
+
+
+        <div class="feature-grid">
+
+            <!-- GAMBAR -->
+            <div class="feature-card">
+                <div class="card-top">
+                    <div class="feature-symbol">01</div>
+                    <span class="feature-tag">GAMBAR</span>
+                </div>
+
+                <div class="feature-icon">▧</div>
+
+                <h3>Pengenalan dari Gambar</h3>
+
+                <p>
+                    Unggah gambar wajah untuk mengetahui
+                    kategori ekspresi yang dikenali beserta
+                    nilai persentase keyakinannya.
+                </p>
+
+                <button onclick="pilihMode('gambar')" class="feature-button">
+                    Pilih Gambar <span>→</span>
+                </button>
+            </div>
+
+
+            <!-- VIDEO -->
+            <div class="feature-card featured">
+                <div class="card-top">
+                    <div class="feature-symbol">02</div>
+                    <span class="feature-tag">VIDEO</span>
+                </div>
+
+                <div class="feature-icon">▷</div>
+
+                <h3>Pengenalan dari Video</h3>
+
+                <p>
+                    Unggah video untuk mengenali wajah dan
+                    mengklasifikasikan ekspresi pada setiap
+                    frame yang diproses.
+                </p>
+
+                <button onclick="pilihMode('video')" class="feature-button">
+                    Pilih Video <span>→</span>
+                </button>
+            </div>
+
+
+            <!-- WEBCAM -->
+            <div class="feature-card">
+                <div class="card-top">
+                    <div class="feature-symbol">03</div>
+                    <span class="feature-tag">LANGSUNG</span>
+                </div>
+
+                <div class="feature-icon">◎</div>
+
+                <h3>Pengenalan melalui Webcam</h3>
+
+                <p>
+                    Gunakan kamera secara langsung untuk
+                    mengenali wajah dan melihat hasil
+                    klasifikasi ekspresi secara real-time.
+                </p>
+
+                <button onclick="pilihMode('webcam')" class="feature-button">
+                    Buka Webcam <span>→</span>
+                </button>
+            </div>
+
+        </div>
+
+
+        <!-- WORKSPACE -->
+        <section class="workspace" id="workspace">
+
+            <div class="workspace-heading">
+                <div>
+                    <span class="eyebrow">AREA PENGENALAN</span>
+                    <h2 id="judul-mode">Area Pengenalan</h2>
+                    <p id="deskripsi-mode">
+                        Pilih metode pengenalan di atas untuk memulai.
+                    </p>
+                </div>
+
+                <span class="workspace-status">
+                    ● SIAP
+                </span>
+            </div>
+
+
+            <!-- IMAGE -->
+            <div id="area-gambar" class="mode-area" hidden>
+                <div class="upload-box">
+                    <div class="upload-icon">↑</div>
+                    <h3>Unggah Gambar Wajah</h3>
+                    <p>Pilih file gambar dari perangkat kamu.</p>
+
+                    <input type="file" id="input-gambar" accept="image/*">
+
+                    <button onclick="prosesGambar()" class="primary-button">
+                        Mulai Pengenalan →
+                    </button>
+                </div>
+
+                <div id="hasil-gambar" class="result-area"></div>
+            </div>
+
+
+            <!-- VIDEO -->
+            <div id="area-video" class="mode-area" hidden>
+                <div class="upload-box">
+                    <div class="upload-icon">▶</div>
+                    <h3>Unggah Video</h3>
+                    <p>Pilih video yang ingin dikenali ekspresinya.</p>
+
+                    <input type="file" id="input-video" accept="video/*">
+
+                    <button onclick="prosesVideo()" class="primary-button">
+                        Mulai Pengenalan →
+                    </button>
+                </div>
+
+                <div id="hasil-video" class="result-area"></div>
+            </div>
+
+
+            <!-- WEBCAM -->
+            <div id="area-webcam" class="mode-area" hidden>
+                <div class="webcam-container">
+                    <video id="kamera" autoplay playsinline muted></video>
+                    <canvas id="canvas" hidden></canvas>
+
+                    <div class="webcam-buttons">
+                        <button onclick="mulaiWebcam()" class="primary-button">
+                            Mulai Kamera
+                        </button>
+
+                        <button onclick="berhentiWebcam()" class="secondary-button">
+                            Matikan Kamera
+                        </button>
+                    </div>
+
+                    <div id="hasil-webcam" class="result-area"></div>
+                </div>
+            </div>
+
+        </section>
+    </section>
+
+
+    <!-- EMOTIONS -->
+    <section class="emotion-section">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">KATEGORI KLASIFIKASI</span>
+                <h2>7 Kategori <span>Ekspresi</span></h2>
+                <p>
+                    Sistem mengenali ekspresi wajah
+                    ke dalam tujuh kategori berikut.
+                </p>
+            </div>
+        </div>
+
+        <div class="emotion-grid">
+            <div class="emotion-item"><span>01</span><strong>Angry</strong></div>
+            <div class="emotion-item"><span>02</span><strong>Disgust</strong></div>
+            <div class="emotion-item"><span>03</span><strong>Fear</strong></div>
+            <div class="emotion-item"><span>04</span><strong>Happy</strong></div>
+            <div class="emotion-item"><span>05</span><strong>Neutral</strong></div>
+            <div class="emotion-item"><span>06</span><strong>Sad</strong></div>
+            <div class="emotion-item"><span>07</span><strong>Surprise</strong></div>
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about section" id="tentang">
+        <div class="about-content">
+            <span class="eyebrow">TENTANG PROYEK</span>
+            <h2>Face Emotion <span>Recognition</span></h2>
+
+            <p>
+                Face Emotion Recognition merupakan aplikasi
+                pengolahan citra digital yang menggunakan MediaPipe
+                untuk menemukan lokasi wajah, OpenCV untuk
+                pemrosesan citra, dan Convolutional Neural Network
+                (CNN) untuk mengenali serta mengklasifikasikan tujuh
+                kategori ekspresi wajah.
+            </p>
+
+            <p>
+                Sistem ini dirancang untuk melakukan pengenalan
+                ekspresi melalui gambar, video, dan kamera secara langsung.
+            </p>
+        </div>
+
+        <div class="about-tech">
+            <div><span>01</span><strong>MediaPipe</strong><small>Pengenalan Lokasi Wajah</small></div>
+            <div><span>02</span><strong>OpenCV</strong><small>Pengolahan Citra</small></div>
+            <div><span>03</span><strong>CNN</strong><small>Klasifikasi Ekspresi</small></div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#beranda" class="brand">
+            <span class="brand-icon">F</span>
+            Face <span>Emotion Recognition</span>
+        </a>
+
+        <p>Sistem Pengenalan dan Klasifikasi Ekspresi Wajah</p>
+        <span>© 2026 Face Emotion Recognition</span>
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

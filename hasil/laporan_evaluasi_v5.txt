@@ -1,0 +1,28 @@
+HASIL EVALUASI MODEL CNN V5
+============================
+
+Akurasi: 59.46%
+
+LAPORAN KLASIFIKASI
+              precision    recall  f1-score   support
+
+       angry       0.54      0.46      0.50       958
+     disgust       0.53      0.62      0.57       111
+        fear       0.44      0.37      0.41      1024
+       happy       0.81      0.79      0.80      1774
+     neutral       0.54      0.54      0.54      1233
+         sad       0.43      0.56      0.49      1247
+    surprise       0.77      0.74      0.75       831
+
+    accuracy                           0.59      7178
+   macro avg       0.58      0.58      0.58      7178
+weighted avg       0.60      0.59      0.60      7178
+
+CONFUSION MATRIX
+[[ 445   16   92   59  122  205   19]
+ [  18   69    6    3    1   13    1]
+ [ 104   18  383   42  112  277   88]
+ [  47   10   55 1398  110  114   40]
+ [  84    7   91   98  660  271   22]
+ [ 116    8  150   80  181  697   15]
+ [  13    2   89   45   32   34  616]]
